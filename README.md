@@ -41,7 +41,7 @@
 
 ## About This Repository
 
-> *A complete, structured curriculum documentation repository engineered for Data Analytics, Machine Learning, and Data Science cohorts — spanning 39 immersive day-by-day modules, 11 dedicated machine learning algorithm notebooks, and over 20 real-world industry datasets.*
+> *A complete, structured curriculum documentation repository engineered for Data Analytics, Machine Learning, and Data Science cohorts — spanning 39 immersive day-by-day modules, 11 dedicated machine learning algorithm notebooks, with real-world industry datasets available in the separate [Datasets repository](https://github.com/JayanGupta/Datasets).*
 
 This repository acts as a **central knowledge base and practical lab manual**. Every single topic combines theoretical foundations, mathematical explanations, live interactive code notebooks, and real-world domain projects.
 
@@ -56,7 +56,7 @@ This repository acts as a **central knowledge base and practical lab manual**. E
 * **Dual-Track Progression**: Separated into a 19-Day Data Analytics foundation and a 20-Day Advanced Data Science & Machine Learning specialization.
 * **11 Hands-On Model Implementations**: Dedicated standalone Jupyter notebooks in `data science notes/models/` implementing classical algorithms (Regression, Decision Trees, Ensembles, Clustering, PCA) from raw theory to evaluation.
 * **Question-and-Answer Framework**: Conceptual question prompts, interview-prep questions, and takeaway syntheses for every major domain.
-* **Centralized Datasets Hub**: Over 20 benchmark datasets preserved in `datasets/` for reproducible learning and instant demonstration resets.
+* **Separate Datasets Hub**: Benchmark datasets are maintained in [JayanGupta/Datasets](https://github.com/JayanGupta/Datasets) for reproducible learning and hands-on experimentation.
 
 ---
 
@@ -142,33 +142,17 @@ Dedicated standalone Jupyter notebooks implementing classical machine learning a
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## Centralized Datasets Hub
+## Datasets Repository
 
-All raw datasets and benchmark files are stored in [`datasets/`](datasets/) for hands-on experimentation:
+The dataset collection has moved to [**JayanGupta/Datasets**](https://github.com/JayanGupta/Datasets), a fork of [HarshvardhanSingh-13/Datasets](https://github.com/HarshvardhanSingh-13/Datasets) containing the upstream collection and the additions previously stored here.
 
+This repository now focuses on notes, notebooks and learning material. Get the datasets separately:
+
+```bash
+git clone https://github.com/JayanGupta/Datasets.git
 ```
-datasets/
-|-- airbnb.csv                             # Global accommodation listings & rental rates
-|-- CarDekho.csv                           # Used car specifications & resale valuations
-|-- creditcard.zip                         # Anonymized financial fraud detection records
-|-- cricbuzz.csv                           # Cricket player records and match telemetry
-|-- disease_prediction.csv                 # Diagnostic symptom-to-disease mappings
-|-- good_read.csv                          # 89,000+ Goodreads books metadata
-|-- industrial_fault_detection_data_1000.csv # IoT sensor readings and machinery fault flags
-|-- jobs.csv                               # Tech employment listings, salary & skill data
-|-- movies.csv                             # 20,000+ IMDb movie titles, budgets & ratings
-|-- myntra.xlsx                            # 24,324 scraped fashion catalog listings
-|-- netflix_titles.csv                     # Netflix streaming catalog metadata
-|-- restaurants.csv                        # 61,425 Swiggy restaurants across 500+ Indian cities
-|-- Salary_Data.csv                        # Experience vs. salary regression benchmark
-|-- songs.csv                              # Music track acoustic features and metadata
-|-- spotify_data clean.csv                 # Spotify danceability, energy & popularity records
-|-- Telco-Customer-Churn.csv               # Telecom subscription customer retention records
-|-- Titanic-Dataset.csv                    # Historical passenger demographics & survival labels
-|-- Travel.csv                             # Holiday package customer behavior records
-|-- OpenBook/                              # 100-part book chunk dataset collection
-`-- Sneaker Sales/                         # Multi-table relational schema & assignment SQL
-```
+
+Choose the relevant dataset folder in that repository when following the exercises.
 
 ---
 
@@ -214,11 +198,7 @@ Notes/
 |       |-- Day 18/                                    # Deep Learning Foundations (MNIST Digits)
 |       |-- Day 19/                                    # Capstone Project: Fact Checker Engine
 |       `-- Day 20/                                    # Data Science Interview Preparation
-|
-`-- datasets/                                          # 30 Categorized Dataset Folders (each with README.md)
-    |-- Airbnb/, Airline Timeseries/, CarDekho/, ...   # Tabular, NLP, Time-Series & SQL datasets
-    |-- OpenBook/, GFG Articles/, Goodread Books/      # Chunked multi-file collections
-    `-- Sneaker Sales/, Mavenmovies/, Swiggy Restaurants/  # Relational & industry datasets
+
 ```
 
 ---

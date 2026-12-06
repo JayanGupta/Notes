@@ -215,10 +215,10 @@ Notes/
 |       |-- Day 19/                                    # Capstone Project: Fact Checker Engine
 |       `-- Day 20/                                    # Data Science Interview Preparation
 |
-`-- datasets/                                          # 20+ Benchmark Datasets Hub
-    |-- airbnb.csv, CarDekho.csv, creditcard.zip, ...  # CSV / XLSX benchmark files
-    |-- OpenBook/                                      # Chunked book collections
-    `-- Sneaker Sales/                                 # Relational SQL schema & assignments
+`-- datasets/                                          # 30 Categorized Dataset Folders (each with README.md)
+    |-- Airbnb/, Airline Timeseries/, CarDekho/, ...   # Tabular, NLP, Time-Series & SQL datasets
+    |-- OpenBook/, GFG Articles/, Goodread Books/      # Chunked multi-file collections
+    `-- Sneaker Sales/, Mavenmovies/, Swiggy Restaurants/  # Relational & industry datasets
 ```
 
 ---

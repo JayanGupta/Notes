@@ -1,6 +1,16 @@
 # Swiggy Restaurants
 
-Complete data file: [`swiggy_restaurants.sqlite`](swiggy_restaurants.sqlite).
+## Main dataset
+
+Original data file: [`restaurants.csv`](restaurants.csv).
+
+Rows: **61,425**. Columns: **8**.
+
+This file is restored byte-for-byte from the original dataset collection.
+
+## Alternative SQLite database
+
+The existing database is preserved unchanged at [`alternatively/swiggy_restaurants.sqlite`](alternatively/swiggy_restaurants.sqlite). It also retains the additional tables and variants listed below.
 
 This is one SQLite database. Distinct source tables and variants are kept together without lossy joins. The `_sources` table records provenance, original column names, checksums and record counts. Exact duplicate source files share a data table.
 
@@ -14,7 +24,7 @@ Open with SQLite or Python:
 
 ```python
 import sqlite3
-connection = sqlite3.connect("swiggy_restaurants.sqlite")
+connection = sqlite3.connect("alternatively/swiggy_restaurants.sqlite")
 print(connection.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall())
 ```
 

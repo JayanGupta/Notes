@@ -1,6 +1,20 @@
 # Myntra Products
 
-Complete data file: [`myntra_products.sqlite`](myntra_products.sqlite).
+## Main dataset
+
+Original data file: [`myntra.xlsx`](myntra.xlsx).
+
+Workbook sheets:
+
+| Sheet | Data rows | Columns |
+|---|---:|---:|
+| data | 24,324 | 8 |
+
+This file is restored byte-for-byte from the original dataset collection.
+
+## Alternative SQLite database
+
+The existing database is preserved unchanged at [`alternatively/myntra_products.sqlite`](alternatively/myntra_products.sqlite). It also retains the additional tables and variants listed below.
 
 This is one SQLite database. Distinct source tables and variants are kept together without lossy joins. The `_sources` table records provenance, original column names, checksums and record counts. Exact duplicate source files share a data table.
 
@@ -15,7 +29,7 @@ Open with SQLite or Python:
 
 ```python
 import sqlite3
-connection = sqlite3.connect("myntra_products.sqlite")
+connection = sqlite3.connect("alternatively/myntra_products.sqlite")
 print(connection.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall())
 ```
 

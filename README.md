@@ -56,7 +56,7 @@ This repository acts as a **central knowledge base and practical lab manual**. E
 * **Dual-Track Progression**: Separated into a 19-Day Data Analytics foundation and a 20-Day Advanced Data Science & Machine Learning specialization.
 * **11 Hands-On Model Implementations**: Dedicated standalone Jupyter notebooks in `data science notes/models/` implementing classical algorithms (Regression, Decision Trees, Ensembles, Clustering, PCA) from raw theory to evaluation.
 * **Question-and-Answer Framework**: Conceptual question prompts, interview-prep questions, and takeaway syntheses for every major domain.
-* **Consolidated Datasets Hub**: Each of the 30 folders in [`datasets/`](datasets/README.md) contains a `readme.md` and one complete data file. Large files use Git LFS.
+* **Consolidated Datasets Hub**: Each of the 30 folders in [`datasets/`](datasets/README.md) contains a `readme.md` and a main data file; retained alternative SQLite databases are stored in `alternatively/` subfolders. Large files use Git LFS.
 
 ---
 
@@ -144,7 +144,9 @@ Dedicated standalone Jupyter notebooks implementing classical machine learning a
 
 ## Dataset Collection
 
-All datasets live in [`datasets/`](datasets/README.md) in this repository. Each folder contains a `readme.md` and one complete data file: CSV, text, workbook, SQL dump or a self-contained SQLite database for datasets with distinct tables and variants.
+All datasets live in [`datasets/`](datasets/README.md) in this repository. Each folder contains a `readme.md` and a main data file: CSV, text, workbook, SQL dump or a self-contained SQLite database for datasets with distinct tables and variants.
+
+Swiggy Restaurants, Myntra Products and IMDB Movies provide the original `restaurants.csv`, `myntra.xlsx` and `movies.csv` files respectively, with their unchanged SQLite databases retained under `alternatively/`.
 
 Split CSV files have been combined and duplicate archives and Google Drive placeholders removed. The folder READMEs describe schemas, record counts, source attribution and how to open the data.
 
@@ -197,7 +199,7 @@ Notes/
 |
 `-- datasets/                                          # 30 complete dataset collections
     |-- README.md                                     # Dataset index and storage notes
-    `-- <dataset folder>/                             # readme.md + one complete data file
+    `-- <dataset folder>/                             # Main file, readme.md; optional alternatively/
 
 ```
 

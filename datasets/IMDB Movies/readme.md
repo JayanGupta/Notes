@@ -1,6 +1,16 @@
 # IMDB Movies
 
-Complete data file: [`imdb_movies.sqlite`](imdb_movies.sqlite).
+## Main dataset
+
+Original data file: [`movies.csv`](movies.csv).
+
+Rows: **19,808**. Columns: **14**.
+
+This file is restored byte-for-byte from the original dataset collection.
+
+## Alternative SQLite database
+
+The existing database is preserved unchanged at [`alternatively/imdb_movies.sqlite`](alternatively/imdb_movies.sqlite). It also retains the additional tables and variants listed below.
 
 This is one SQLite database. Distinct source tables and variants are kept together without lossy joins. The `_sources` table records provenance, original column names, checksums and record counts. Exact duplicate source files share a data table.
 
@@ -24,7 +34,7 @@ Open with SQLite or Python:
 
 ```python
 import sqlite3
-connection = sqlite3.connect("imdb_movies.sqlite")
+connection = sqlite3.connect("alternatively/imdb_movies.sqlite")
 print(connection.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall())
 ```
 

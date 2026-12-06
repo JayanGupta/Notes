@@ -41,7 +41,7 @@
 
 ## About This Repository
 
-> *A complete, structured curriculum documentation repository engineered for Data Analytics, Machine Learning, and Data Science cohorts — spanning 39 immersive day-by-day modules, 11 dedicated machine learning algorithm notebooks, with real-world industry datasets available in the separate [Datasets repository](https://github.com/JayanGupta/Datasets).*
+> *A complete, structured curriculum documentation repository engineered for Data Analytics, Machine Learning, and Data Science cohorts — spanning 39 immersive day-by-day modules, 11 dedicated machine learning algorithm notebooks, with 30 dataset collections organized under [`datasets/`](datasets/README.md).*
 
 This repository acts as a **central knowledge base and practical lab manual**. Every single topic combines theoretical foundations, mathematical explanations, live interactive code notebooks, and real-world domain projects.
 
@@ -56,7 +56,7 @@ This repository acts as a **central knowledge base and practical lab manual**. E
 * **Dual-Track Progression**: Separated into a 19-Day Data Analytics foundation and a 20-Day Advanced Data Science & Machine Learning specialization.
 * **11 Hands-On Model Implementations**: Dedicated standalone Jupyter notebooks in `data science notes/models/` implementing classical algorithms (Regression, Decision Trees, Ensembles, Clustering, PCA) from raw theory to evaluation.
 * **Question-and-Answer Framework**: Conceptual question prompts, interview-prep questions, and takeaway syntheses for every major domain.
-* **Separate Datasets Hub**: Benchmark datasets are maintained in [JayanGupta/Datasets](https://github.com/JayanGupta/Datasets) for reproducible learning and hands-on experimentation.
+* **Consolidated Datasets Hub**: Each of the 30 folders in [`datasets/`](datasets/README.md) contains a `readme.md` and one complete data file. Large files use Git LFS.
 
 ---
 
@@ -142,17 +142,13 @@ Dedicated standalone Jupyter notebooks implementing classical machine learning a
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## Datasets Repository
+## Dataset Collection
 
-The dataset collection has moved to [**JayanGupta/Datasets**](https://github.com/JayanGupta/Datasets), a fork of [HarshvardhanSingh-13/Datasets](https://github.com/HarshvardhanSingh-13/Datasets) containing the upstream collection and the additions previously stored here.
+All datasets live in [`datasets/`](datasets/README.md) in this repository. Each folder contains a `readme.md` and one complete data file: CSV, text, workbook, SQL dump or a self-contained SQLite database for datasets with distinct tables and variants.
 
-This repository now focuses on notes, notebooks and learning material. Get the datasets separately:
+Split CSV files have been combined and duplicate archives and Google Drive placeholders removed. The folder READMEs describe schemas, record counts, source attribution and how to open the data.
 
-```bash
-git clone https://github.com/JayanGupta/Datasets.git
-```
-
-Choose the relevant dataset folder in that repository when following the exercises.
+Files larger than 100 MiB use Git LFS. Install Git LFS before cloning, or run `git lfs install` followed by `git lfs pull` in an existing clone. Plain Git clones without Git LFS contain pointers for those large files.
 
 ---
 
@@ -198,6 +194,10 @@ Notes/
 |       |-- Day 18/                                    # Deep Learning Foundations (MNIST Digits)
 |       |-- Day 19/                                    # Capstone Project: Fact Checker Engine
 |       `-- Day 20/                                    # Data Science Interview Preparation
+|
+`-- datasets/                                          # 30 complete dataset collections
+    |-- README.md                                     # Dataset index and storage notes
+    `-- <dataset folder>/                             # readme.md + one complete data file
 
 ```
 
@@ -209,8 +209,10 @@ Notes/
 
 ### 1. Clone the Repository
 ```bash
+git lfs install
 git clone https://github.com/JayanGupta/Notes.git
 cd Notes
+git lfs pull
 ```
 
 ### 2. Install Required Dependencies
